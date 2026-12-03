@@ -429,9 +429,9 @@ cozy-device-helper@^3.8.0:
     lodash "^4.17.19"
 
 cozy-flags@^4.7.0:
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/cozy-flags/-/cozy-flags-4.7.0.tgz#d7b239bb136e1268b18fcedd822fc666c8ad6816"
-  integrity sha512-nng1m2hG4x3zzUKAco467tkGjM+vmRU5lcH2umFAJ0B+i0KSQGORFk+K3+YxDo0mKANVNmnfuIDSwYbgA1rZ6Q==
+  version "4.9.5"
+  resolved "https://registry.yarnpkg.com/cozy-flags/-/cozy-flags-4.9.5.tgz#9d46c4ce1a31a7fc729970a0895c3f66afa2086c"
+  integrity sha512-fT0xqjJxzzj6ZI8K5eJiy5hzf6cJtOcN0mjl4y9ug6QvnoyR97Vhfj0AaAG0MXf7XFamtqaCOSsqJZDztEPZ6A==
   dependencies:
     microee "^0.0.6"
 
